@@ -1,4 +1,4 @@
-# OWCA-PRIVATE
+# OWCA-license.txt
 
 OWCA PRIVATE LICENSE — WERSJA 1.0 (OWCA-PRIVATE-1.0)
 Polityka licencyjna: OWCA-IP-001
