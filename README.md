@@ -1,0 +1,2 @@
+# OWCA-PRIVATE
+licencje 
